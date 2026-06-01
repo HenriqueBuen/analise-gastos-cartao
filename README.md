@@ -101,12 +101,7 @@ python analise_gastos.py
 
 ---
 
-## 👤 Sobre mim
 
-Estou em formação na área de dados e esse projeto nasceu da vontade de entender como dados de transações podem gerar valor real. Toda sugestão é bem-vinda!
 
-**[LinkedIn](https://linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)**
-
----
 
 *Dataset 100% simulado. Nenhum dado real foi utilizado.*
